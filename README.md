@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Basil 👋
 
-<!--
-**Basil347/Basil347** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an embedded software engineer at Wisilica India, working on BLE-enabled smart lighting and IoT products. I started on the Android side, so I've worked on both the device and the app that controls it.
 
-Here are some ideas to get you started:
+**What I work with**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Firmware:** Embedded C, Nordic nRF52, ESP32, Telink, Zephyr RTOS, FreeRTOS
+- **Wireless and protocols:** BLE, BLE Mesh, DALI, I2C, UART
+- **Testing:** Python test scripts, functional and regression testing
+- **Android:** Kotlin, Jetpack Compose, Kotlin Multiplatform
+- **Machine learning:** Scikit-learn, XGBoost, TensorFlow
+
+**Find me here**
+
+[Portfolio](https://basil347.github.io) · [LinkedIn](https://www.linkedin.com/in/basil-mathew-cibi-585741258/) · [Email](mailto:basilcibi347@gmail.com)
